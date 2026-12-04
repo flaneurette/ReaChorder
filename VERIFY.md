@@ -6,11 +6,6 @@ All commits are GPG-signed with Key ID: : `9027C715270B8459` or `E73A4164C4E8BAC
 gpg --keyserver keys.openpgp.org --recv-keys 9027C715270B8459
 git log --show-signature
 ```
-Alternative check:
-```bash
-gpg --keyserver https://flaneurette.com/.well-known/flaneurette.pub --recv-keys 9027C715270B8459
-git log --show-signature
-```
 Note: GPG may show a trust warning - this is normal until you explicitly trust the key.
 ### Security
 - The Web (flow) interface commits may be less secure if GitHub was compromised at that moment of committing.

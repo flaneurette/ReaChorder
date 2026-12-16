@@ -7,11 +7,11 @@ ReaChorder is a Python extension/plugin that enables you to generate songs in MI
 
 # What does it do?
 A demo song (part) was created with a single click, using the "Catchy" chord progression. Using Synth1 for all tracks:
-https://github.com/activelore/ReaChorder/blob/master/Binaries/RC-song.mp3?raw=true
+https://github.com/flaneurette/ReaChorder/blob/master/Binaries/RC-song.mp3?raw=true
 
 # What does it look like?
 
-<img src="https://raw.githubusercontent.com/activelore/ReaChorder/master/images/screenshot.png" />
+<img src="https://raw.githubusercontent.com/flaneurette/ReaChorder/master/images/screenshot.png" />
 
 # Requirements:
 
@@ -29,11 +29,11 @@ Minimum required software
 
 Adding Python to your Reaper, click use ReaScript. Locate the path and force Reaper to find the Python version.
 
-<img src="https://raw.githubusercontent.com/activelore/ReaChorder/master/images/reaper-pref.png" />
+<img src="https://raw.githubusercontent.com/flaneurette/ReaChorder/master/images/reaper-pref.png" />
 
 Then, in the MIDI editor, edit the menu (right click in menu) and add a new ReaScript, locate Reachorder and click add.
 
-<img src="https://raw.githubusercontent.com/activelore/ReaChorder/master/images/reaper-action-list.png" />
+<img src="https://raw.githubusercontent.com/flaneurette/ReaChorder/master/images/reaper-action-list.png" />
 
 # Discussion
 
